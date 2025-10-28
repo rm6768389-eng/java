@@ -1,0 +1,11 @@
+*{
+    font-family:"Time New Roman" ;
+}
+h1{
+    text-align: center;
+    text-size-adjust: 20px;
+    text-transform: capitalize;
+}
+#outer{
+    font-size: 25px;
+}

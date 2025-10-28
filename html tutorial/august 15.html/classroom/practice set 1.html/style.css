@@ -1,0 +1,39 @@
+#box{
+    background-color: aquamarine;
+}
+p{
+  color: brown;  
+  text-align: right;
+}
+.heading{
+  color: red;
+}
+h1{
+  text-decoration: line-through;
+}
+h2{
+  text-decoration: blue underline;
+}
+h3{
+  text-decoration: blue wavy underline;
+}
+button{
+  background-color: green;
+}
+style{
+  color: blue;
+}
+#one{
+   font-size: 26px;
+}
+#two{
+  font-size: 34px;
+}
+#three{
+  font-size: 5px;
+}
+#four{
+  font-size: 50px;
+  line-height: normal;
+  text-transform: capitalize;
+}

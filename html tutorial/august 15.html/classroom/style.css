@@ -1,0 +1,23 @@
+ h1{
+            color:blue;
+        }
+p{
+    color:rgb(94, 13, 128);
+}  
+button{
+    color:rgb(197, 19, 19);
+    background-color: rgb(173, 103, 49);
+}      
+body{
+    background-color: rgba(202, 186, 202, 0.229);
+}
+#headingone{
+    color: darksalmon;
+}
+
+#headingtwo{
+    color: deeppink;
+}
+#headingthree{
+    color: aqua;
+}

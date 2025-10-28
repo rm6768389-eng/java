@@ -1,0 +1,12 @@
+.loader{
+    width: 100px;
+    height: 100px;
+   /* border-radius: 50%;
+    border: 10px solid black;*/
+    border-top: 10px solid black;
+     border-bottom: 10px solid blueviolet;
+     border-right:10px solid blue;
+     border-left: 10px solid skyblue;
+
+    background-color: pink;
+}

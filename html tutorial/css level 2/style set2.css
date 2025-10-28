@@ -1,0 +1,30 @@
+.my-box{
+    width: 200px;
+    height:400px;
+    background-color:lightblue;
+    border: 2px solid navy;
+    margin: 20px;
+
+}
+
+.div-1{
+    height: 100px;
+    width: 100px;
+    background-color:red;
+    border-radius: 50%;
+    text-align: center;
+}
+.div-2{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border-radius: 50%;
+    text-align: center;
+}
+.div-3{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    border-radius: 50%;
+    text-align: center;
+}

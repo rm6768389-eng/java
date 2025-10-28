@@ -1,0 +1,32 @@
+body{
+    text-align: center;
+}
+div{
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border: 2px solid black;
+}
+#container{
+    width: 800px;
+    height: 200px;
+    /*row,row-reverse:let 12345 when i put row reverse then it show 54321,column,column-reverse;
+    its syntax is use( flex-direction)*/
+
+}
+#box1{
+    background-color: aqua;
+}
+#box2{
+    background-color: rgb(169, 23, 115);
+}
+#box3{
+    background-color: rgb(90, 17, 101);
+}
+#box4{
+    background-color: rgb(190, 91, 20);
+}
+#box5{
+    background-color: rgb(33, 17, 143);
+}
+/*row,row-reverse:let 12345 when i put row reverse then it show 54321,column,column-reverse;*/
